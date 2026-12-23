@@ -3,57 +3,69 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#160906">
+    <meta name="theme-color" content="#9b1d16">
     <meta name="description" content="A 30-second Christmas reel with music from 2:15.">
     <title>Christmas Eve</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main class="page-shell">
-      <div class="scene" id="scene">
-        <span class="orb orb-one" aria-hidden="true"></span>
-        <span class="orb orb-two" aria-hidden="true"></span>
-        <span class="spark spark-one" aria-hidden="true"></span>
-        <span class="spark spark-two" aria-hidden="true"></span>
+    <div class="page-frame">
+      <header class="site-header">
+        <a class="brand" href="#">Christmas Eve</a>
+        <nav aria-label="Main navigation">
+          <a href="#reel">Reel</a>
+          <a href="#story">Story</a>
+          <a href="#details">Details</a>
+          <a href="#music">Music</a>
+        </nav>
+      </header>
 
-        <section class="hero" aria-labelledby="page-title">
-          <div class="video-frame" data-depth="34">
-            <div class="frame-glow" aria-hidden="true"></div>
-            <video
-              id="reel"
-              autoplay
-              muted
-              loop
-              playsinline
-              controls
-              preload="metadata"
-              poster="cover.jpg"
-              aria-label="Christmas Eve reel"
-            >
-              <source src="christmas-eve.mp4" type="video/mp4">
-              Your browser does not support HTML video.
-            </video>
-            <button id="sound-button" class="sound-button" type="button">
-              <span aria-hidden="true">♪</span>
-              <span>Play with music</span>
-            </button>
-          </div>
+      <main class="page-shell">
+        <div class="scene" id="scene">
+          <span class="orb orb-one" aria-hidden="true"></span>
+          <span class="orb orb-two" aria-hidden="true"></span>
+          <span class="spark spark-one" aria-hidden="true"></span>
+          <span class="spark spark-two" aria-hidden="true"></span>
 
-          <div class="copy-panel">
-            <div class="eyebrow" data-depth="12">Christmas Eve reel</div>
-            <h1 id="page-title" data-depth="20">Merry Christmas</h1>
-            <p class="subtitle" data-depth="14">And happy new year</p>
-            <p class="description" data-depth="16">A 30-second Christmas reel with music from 2:15.</p>
+          <section class="hero" aria-labelledby="page-title">
+            <div class="copy-panel" id="story">
+              <div class="eyebrow" data-depth="12">A Christmas story</div>
+              <h1 id="page-title" data-depth="20">Merry Christmas</h1>
+              <p class="subtitle" data-depth="14">And happy new year</p>
+              <p class="description" data-depth="16">A warm 30-second Christmas reel with music from 2:15.</p>
 
-            <div class="details" data-depth="10">
-              <span>30 seconds</span>
-              <span>Vertical reel</span>
-              <span>Music at 2:15</span>
+              <div class="details" id="details" data-depth="10">
+                <span>30 seconds</span>
+                <span>Vertical reel</span>
+                <span id="music">Music at 2:15</span>
+              </div>
             </div>
-          </div>
-        </section>
-      </div>
-    </main>
+
+            <div class="video-frame" id="reel" data-depth="34">
+              <div class="frame-glow" aria-hidden="true"></div>
+              <video
+                id="reel-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+                preload="metadata"
+                poster="cover.jpg"
+                aria-label="Christmas Eve reel"
+              >
+                <source src="christmas-eve.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+              </video>
+              <button id="sound-button" class="sound-button" type="button">
+                <span aria-hidden="true">♪</span>
+                <span>Play with music</span>
+              </button>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
 
     <script src="script.js"></script>
   </body>

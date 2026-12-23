@@ -1,4 +1,4 @@
-const reel = document.querySelector("#reel");
+const reel = document.querySelector("#reel-video");
 const soundButton = document.querySelector("#sound-button");
 const scene = document.querySelector("#scene");
 const videoFrame = document.querySelector(".video-frame");
