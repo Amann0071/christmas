@@ -10,38 +10,46 @@
   </head>
   <body>
     <main class="page-shell">
-      <section class="hero" aria-labelledby="page-title">
-        <div class="eyebrow">A Christmas reel</div>
-        <h1 id="page-title">Christmas Eve</h1>
-        <p class="subtitle">A warm, animated Christmas scene with music from 2:15.</p>
+      <div class="scene" id="scene">
+        <span class="orb orb-one" aria-hidden="true"></span>
+        <span class="orb orb-two" aria-hidden="true"></span>
+        <span class="spark spark-one" aria-hidden="true"></span>
+        <span class="spark spark-two" aria-hidden="true"></span>
 
-        <div class="video-frame">
-          <video
-            id="reel"
-            autoplay
-            muted
-            loop
-            playsinline
-            controls
-            preload="metadata"
-            poster="cover.jpg"
-            aria-label="Christmas Eve reel"
-          >
-            <source src="christmas-eve.mp4" type="video/mp4">
-            Your browser does not support HTML video.
-          </video>
-          <button id="sound-button" class="sound-button" type="button">
-            <span aria-hidden="true">♪</span>
-            <span>Play with music</span>
-          </button>
-        </div>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="eyebrow" data-depth="12">A Christmas reel</div>
+          <h1 id="page-title" data-depth="20">Christmas Eve</h1>
+          <p class="subtitle" data-depth="14">A warm, animated Christmas scene with music from 2:15.</p>
 
-        <div class="details">
-          <span>30 seconds</span>
-          <span>Vertical reel</span>
-          <span>Music at 2:15</span>
-        </div>
-      </section>
+          <div class="video-frame" data-depth="34">
+            <div class="frame-glow" aria-hidden="true"></div>
+            <video
+              id="reel"
+              autoplay
+              muted
+              loop
+              playsinline
+              controls
+              preload="metadata"
+              poster="cover.jpg"
+              aria-label="Christmas Eve reel"
+            >
+              <source src="christmas-eve.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <button id="sound-button" class="sound-button" type="button">
+              <span aria-hidden="true">♪</span>
+              <span>Play with music</span>
+            </button>
+          </div>
+
+          <div class="details" data-depth="10">
+            <span>30 seconds</span>
+            <span>Vertical reel</span>
+            <span>Music at 2:15</span>
+          </div>
+        </section>
+      </div>
     </main>
 
     <script src="script.js"></script>
