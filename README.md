@@ -2,6 +2,11 @@
 
 A living room on Christmas Eve, thirty seconds that loop. It starts in the dark. A single spark appears at the end of the string of fairy lights, and as a music box begins "We Wish You a Merry Christmas" the spark runs along the garland on the mantel and up around the tree; every bulb it passes comes on, on the notes of the tune, and the room comes out of the dark a little at a time. On the last note of the verse the spark reaches the top, the star lights, the fire roars up and the room is warm: stockings, candles, a wreath, presents, cocoa steaming on the side table, a blanket thrown over the arm of the chair, snow falling past the street lamp outside. Through the chorus the bulbs twinkle with the music and the cat on the rug sleeps through all of it: curled up, its back rising and falling, one ear flicking when a log pops. Then the box runs down, the bulbs go out one after another with the last phrase, the star last, and the dark that is left is the dark it began in. Under the picture, the Python that renders it and plays it scrolls by.
 
+## web
+
+The public player is at [amann0071.github.io/christmas](https://amann0071.github.io/christmas/).
+The page uses separate [index.html](index.html), [styles.css](styles.css), and [script.js](script.js) files.
+
 ## how it was made
 
 - **A room built in metres.** As in [waiting room](/a/028-waiting-room/), nothing is placed by hand on a canvas. [film/livingroom.py](/a/030-christmas-eve/film/livingroom.py) is a tiny 3D renderer in numpy, about 1200 lines: the room is some 300 boxes, cylinders, ellipsoids and cones in world coordinates, with a snowy garden, a street lamp and a painted row of houses outside. One fixed camera casts a ray through each of 270 × 300 pixels, once, and remembers what it hit; stone courses, floor boards, the rug, wrapping paper, book spines and the cable knit of the blanket are small formulas of the point that was hit (`paint`).

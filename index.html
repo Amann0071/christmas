@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#160906">
+    <meta name="description" content="A 30-second Christmas reel with music from 2:15.">
+    <title>Christmas Eve</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="eyebrow">A Christmas reel</div>
+        <h1 id="page-title">Christmas Eve</h1>
+        <p class="subtitle">A warm, animated Christmas scene with music from 2:15.</p>
+
+        <div class="video-frame">
+          <video
+            id="reel"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+            preload="metadata"
+            poster="cover.jpg"
+            aria-label="Christmas Eve reel"
+          >
+            <source src="christmas-eve.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+          <button id="sound-button" class="sound-button" type="button">
+            <span aria-hidden="true">♪</span>
+            <span>Play with music</span>
+          </button>
+        </div>
+
+        <div class="details">
+          <span>30 seconds</span>
+          <span>Vertical reel</span>
+          <span>Music at 2:15</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
